@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>University Commons Bookshop</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">UCB</span>
+        <div>
+          <h1 class="shop-name">University Commons Bookshop</h1>
+          <p class="shop-tagline">Official Campus Textbooks &amp; Course Materials</p>
+        </div>
+      </div>
+      <a href="#cart-section" class="header-cart-link" aria-label="Jump to shopping cart">
+        <span>Cart</span>
+        <span id="header-cart-count" class="cart-badge">0</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="container page-layout">
+    <section class="catalog-section" aria-labelledby="catalog-heading">
+      <div class="section-header">
+        <div>
+          <h2 id="catalog-heading">Available Course Books</h2>
+          <p class="section-subtitle">Select textbooks for this semester and add them to your shopping list.</p>
+        </div>
+        <div class="search-wrap">
+          <label for="book-search" class="sr-only">Search books by title or author</label>
+          <input
+            type="search"
+            id="book-search"
+            class="search-input"
+            placeholder="Search title or author..."
+          >
+        </div>
+      </div>
+
+      <div id="book-grid" class="book-grid">
+        <article class="book-card" data-id="cs101" data-title="Data Structures &amp; Algorithms" data-author="Dr. Elena Vance" data-price="64.99">
+          <div class="book-cover-wrap">
+            <img src="images/book-algorithms.svg" alt="Cover of Data Structures and Algorithms by Dr. Elena Vance" class="book-cover">
+            <span class="book-dept">CS 201</span>
+          </div>
+          <div class="book-info">
+            <h3 class="book-title">Data Structures &amp; Algorithms</h3>
+            <p class="book-author">by Dr. Elena Vance</p>
+            <div class="book-footer">
+              <p class="book-price">$64.99</p>
+              <button type="button" class="btn btn-primary add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-id="math204" data-title="Multivariable Calculus" data-author="Prof. Marcus Chen" data-price="79.50">
+          <div class="book-cover-wrap">
+            <img src="images/book-calculus.svg" alt="Cover of Multivariable Calculus by Prof. Marcus Chen" class="book-cover">
+            <span class="book-dept">MATH 204</span>
+          </div>
+          <div class="book-info">
+            <h3 class="book-title">Multivariable Calculus</h3>
+            <p class="book-author">by Prof. Marcus Chen</p>
+            <div class="book-footer">
+              <p class="book-price">$79.50</p>
+              <button type="button" class="btn btn-primary add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-id="phys150" data-title="Principles of Modern Physics" data-author="Dr. Neil Patel" data-price="85.00">
+          <div class="book-cover-wrap">
+            <img src="images/book-physics.svg" alt="Cover of Principles of Modern Physics by Dr. Neil Patel" class="book-cover">
+            <span class="book-dept">PHYS 150</span>
+          </div>
+          <div class="book-info">
+            <h3 class="book-title">Principles of Modern Physics</h3>
+            <p class="book-author">by Dr. Neil Patel</p>
+            <div class="book-footer">
+              <p class="book-price">$85.00</p>
+              <button type="button" class="btn btn-primary add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-id="econ102" data-title="Macroeconomics: Theory &amp; Policy" data-author="Clara Alvarez, PhD" data-price="54.25">
+          <div class="book-cover-wrap">
+            <img src="images/book-economics.svg" alt="Cover of Macroeconomics: Theory and Policy by Clara Alvarez, PhD" class="book-cover">
+            <span class="book-dept">ECON 102</span>
+          </div>
+          <div class="book-info">
+            <h3 class="book-title">Macroeconomics: Theory &amp; Policy</h3>
+            <p class="book-author">by Clara Alvarez, PhD</p>
+            <div class="book-footer">
+              <p class="book-price">$54.25</p>
+              <button type="button" class="btn btn-primary add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-id="chem210" data-title="Organic Chemistry" data-author="Dr. Samuel Brooks" data-price="92.00">
+          <div class="book-cover-wrap">
+            <img src="images/book-chemistry.svg" alt="Cover of Organic Chemistry by Dr. Samuel Brooks" class="book-cover">
+            <span class="book-dept">CHEM 210</span>
+          </div>
+          <div class="book-info">
+            <h3 class="book-title">Organic Chemistry</h3>
+            <p class="book-author">by Dr. Samuel Brooks</p>
+            <div class="book-footer">
+              <p class="book-price">$92.00</p>
+              <button type="button" class="btn btn-primary add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-id="psyc110" data-title="Cognitive Psychology" data-author="Prof. Maya Lin" data-price="48.75">
+          <div class="book-cover-wrap">
+            <img src="images/book-psychology.svg" alt="Cover of Cognitive Psychology by Prof. Maya Lin" class="book-cover">
+            <span class="book-dept">PSYC 110</span>
+          </div>
+          <div class="book-info">
+            <h3 class="book-title">Cognitive Psychology</h3>
+            <p class="book-author">by Prof. Maya Lin</p>
+            <div class="book-footer">
+              <p class="book-price">$48.75</p>
+              <button type="button" class="btn btn-primary add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p id="no-results-msg" class="no-results hidden">No books match your search.</p>
+    </section>
+
+    <aside id="cart-section" class="cart-section" aria-labelledby="cart-heading" aria-live="polite">
+      <div class="cart-card">
+        <div class="cart-header">
+          <h2 id="cart-heading">Shopping Cart</h2>
+          <span id="cart-item-count" class="cart-summary-count">0 items</span>
+        </div>
+
+        <div id="cart-empty" class="cart-empty">
+          <p>Your cart is currently empty.</p>
+          <p class="cart-empty-hint">Click <strong>Add to Cart</strong> on any textbook to add it to your list.</p>
+        </div>
+
+        <ul id="cart-items" class="cart-items"></ul>
+
+        <div class="cart-footer">
+          <div class="total-row">
+            <span class="total-label">Total Price</span>
+            <span id="cart-total" class="total-value">$0.00</span>
+          </div>
+          <button type="button" id="clear-cart-btn" class="btn btn-secondary clear-cart-btn" disabled>
+            Clear Cart
+          </button>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 University Commons Bookshop &bull; Student Textbook Portal</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
